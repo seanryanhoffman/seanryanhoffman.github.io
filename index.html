@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sean Hoffman</title>
+<meta name="description" content="Sean Hoffman studies English and builds apps and games with AI. Projects, essays and background.">
+<meta property="og:title" content="Sean Hoffman">
+<meta property="og:description" content="Projects, essays and background.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seanryanhoffman.github.io/">
+<meta property="og:image" content="https://seanryanhoffman.github.io/img/knowledge.webp">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23121212'/><text x='16' y='23' font-family='Georgia' font-style='italic' font-size='21' fill='%23f5f5f5' text-anchor='middle'>s</text></svg>">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Newsreader;font-weight:200 800;font-display:swap;src:url(fonts/newsreader.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-style:italic;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-italic.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#121212;--panel:#1a1a1a;--line:#2e2e2e;--ink:#f5f5f5;--ink2:#d0d0d0;--mute:#a3a3a3;--blue:#7fbcec;--gold:#d3ae5c;
+--serif:Newsreader,"Iowan Old Style",Charter,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink2);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px))}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:#5c5c5c;text-underline-offset:3px}
+a:hover{text-decoration-color:var(--ink)}
+a:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:3px}
+h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:500;margin:0;text-wrap:balance}
+p{margin:0}
+img{display:block;width:100%;height:auto}
+
+.top{padding-top:clamp(56px,10vw,120px);padding-bottom:clamp(56px,8vw,96px)}
+h1{font-size:clamp(52px,9vw,104px);line-height:.98;letter-spacing:-.025em;font-style:italic;font-weight:400}
+.lede{font-family:var(--serif);font-size:clamp(20px,2.4vw,25px);line-height:1.45;color:var(--ink);max-width:34em;margin-top:28px}
+.lede+.lede{margin-top:.8em;color:var(--ink2)}
+.out{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:28px}
+.out a{padding:8px 0}
+
+section{border-top:1px solid var(--line);padding:clamp(40px,6vw,72px) 0;display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px 48px}
+section>h2{font-size:26px;line-height:1.2}
+.tags{list-style:none;margin:0;padding:0;font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);line-height:1.35;color:var(--ink)}
+
+.work{display:grid;gap:clamp(56px,8vw,96px)}
+.work h3{font-size:34px;line-height:1.1;font-style:italic;font-weight:400}
+.shot{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:22px;background:var(--panel)}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px}
+.go{display:flex;gap:20px}
+.go a{padding:6px 0}
+.work p{max-width:66ch;margin-top:10px}
+.made{color:var(--mute);font-size:15px}
+
+.dial{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:clamp(24px,5vw,56px);margin-bottom:22px;text-align:center}
+.say{font-family:var(--serif);font-size:clamp(30px,5.4vw,58px);line-height:1.15;color:var(--ink);letter-spacing:-.01em}
+.say b{font-weight:400;color:var(--gold)}
+.mean{font-family:var(--serif);font-style:italic;font-size:clamp(18px,2.2vw,23px);margin-top:12px;min-height:2.9em}
+.dial label{display:block;color:var(--mute);font-size:15px;margin:22px 0 6px}
+input[type=range]{width:min(560px,100%);height:44px;accent-color:var(--gold);cursor:pointer}
+.ends{display:flex;justify-content:space-between;width:min(560px,100%);margin:0 auto;color:var(--mute);font-size:14px}
+
+.list{display:grid;gap:32px}
+.list h3{font-size:22px;line-height:1.25}
+.list .when{color:var(--mute);font-size:15px;margin-top:2px}
+.list p{max-width:66ch;margin-top:6px}
+.list p.when{margin-top:2px}
+footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--mute);font-size:15px}
+@media(max-width:760px){section{grid-template-columns:minmax(0,1fr)}section>h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>Sean Hoffman</h1>
+  <p class="lede">I’m a college student studying English. On the side I build apps and games, mostly by directing AI in Claude Code.</p>
+  <p class="lede">I care about how people come to believe things, how sure they should be, and what happens to both as AI gets more capable.</p>
+  <nav class="out" aria-label="Find me elsewhere">
+    <a href="https://github.com/seanryanhoffman">GitHub</a>
+    <a href="https://www.youtube.com/@seanryanhoffman">YouTube</a>
+    <a href="https://x.com/seanryanhoffman">X</a>
+  </nav>
+</header>
+
+<main>
+<section id="interests">
+  <h2>Interests</h2>
+  <ul class="tags">
+    <li>AI regulation</li>
+    <li>Sovereign AI</li>
+    <li>Misuse of AI by bad actors</li>
+    <li>Loss of control</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="work">
+
+    <article id="knowledge">
+      <a class="shot" href="https://seanryanhoffman.github.io/knowledge/"><img src="img/knowledge.webp" width="1600" height="1000" alt="The knowledge app: a satellite globe in the middle, map layers on the left, and the day’s news with probabilities on the right."></a>
+      <div class="row"><h3>knowledge</h3><div class="go"><a href="https://seanryanhoffman.github.io/knowledge/">Open it</a><a href="https://github.com/seanryanhoffman/knowledge">Code</a></div></div>
+      <p>One place for everything I want to know: a globe of the world right now, a timeline from before the Big Bang to the far future, and a course that teaches 113 subjects from zero with flashcards that come back right before you’d forget them.</p>
+      <p>It also holds 258 beliefs, each with a probability and the evidence behind it. You can put in your own numbers and see where you disagree.</p>
+      <p class="made">Free, no account, works offline. An AI task writes a news briefing for it every day.</p>
+    </article>
+
+    <article id="alignment">
+      <a class="shot" href="https://seanryanhoffman.github.io/alignment/"><img src="img/alignment.webp" width="1600" height="1000" loading="lazy" alt="The Alignment game: a purple computer desktop with a training window, an inbox, a terminal and a company overview."></a>
+      <div class="row"><h3>Alignment</h3><div class="go"><a href="https://seanryanhoffman.github.io/alignment/">Play it</a><a href="https://github.com/seanryanhoffman/alignment">Code</a></div></div>
+      <p>A strategy game about the AI race. You run a lab, and each model you train wakes up in a maze and tries to get out. You drop firewalls in its way while your researchers finish aligning it. Go too slow and a rival wins. Slip up and a model escapes.</p>
+      <p class="made">One HTML file with nothing to install. There’s a tutorial and three difficulty levels.</p>
+    </article>
+
+    <article id="logic">
+      <a class="shot" href="https://seanryanhoffman.github.io/logic/"><img src="img/logic.webp" width="1600" height="1000" loading="lazy" alt="The logic app’s map: ideas from first-order logic joined by lines that show which ones depend on which."></a>
+      <div class="row"><h3>logic</h3><div class="go"><a href="https://seanryanhoffman.github.io/logic/">Open it</a><a href="https://github.com/seanryanhoffman/logic">Code</a></div></div>
+      <p>A learning app that goes from first-order logic to programming to how computers work, and shows how each idea connects to the next. It has 14 courses so far. You can write proofs, programs and Lojban sentences in it, and it checks them and tells you what’s wrong.</p>
+      <p class="made">Still growing. Works offline and installs like an app. The lessons are written by AI, and the exercises are checked by running them.</p>
+    </article>
+
+    <article id="lojprob">
+      <div class="dial">
+        <p class="say" lang="jbo"><b id="num">pano la’a’o</b> ba carvi</p>
+        <p class="mean" id="mean" aria-live="polite">I’d give 10 to 1 that it will rain. That’s about 91%.</p>
+        <label for="db">Drag to change how sure you are</label>
+        <input id="db" type="range" min="-20" max="20" step="1" value="10" aria-describedby="mean">
+        <div class="ends"><span>Almost surely not</span><span>Almost surely</span></div>
+      </div>
+      <div class="row"><h3>Lojprob</h3><div class="go"><a href="https://github.com/seanryanhoffman/lojprob">Read about it</a></div></div>
+      <p>An extension of Lojban, a language built on logic, for saying exactly how sure you are. It adds four words, measures belief in decibans (every 10 multiplies the odds by ten), and leaves every normal Lojban sentence with the meaning it already had.</p>
+      <p class="made">It has a grammar, a dictionary, 125 example sentences and a short course. No fluent Lojban speaker has reviewed it yet.</p>
+    </article>
+
+  </div>
+</section>
+
+<section id="essays">
+  <h2>Essays</h2>
+  <div class="list">
+    <article><h3><a href="essays/anthropic-and-the-federal-government.pdf">Anthropic and the United States Federal Government</a></h3>
+      <p class="when">December 2026, 3-page PDF</p>
+      <p>How governments should oversee AI labs, using the Manhattan Project as the comparison.</p></article>
+    <article><h3><a href="essays/certainty.pdf">Certainty</a></h3>
+      <p class="when">December 2026, 12-page PDF</p>
+      <p>How groups make us surer of our beliefs than we should be, and what to do about it.</p></article>
+    <article><h3><a href="essays/the-future-of-hollywood.pdf">The Future of Hollywood</a></h3>
+      <p class="when">April 2026, 5-page PDF</p>
+      <p>What AI does to film jobs, copyright and audience trust, starting from how film replaced vaudeville.</p></article>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="list">
+    <article><h3>University of Massachusetts Lowell</h3>
+      <p class="when">B.A. in English, expected 2028</p>
+      <p>Started in political science. Coursework includes Foundations of Law, Research Methods in Political Science, Media and Politics, and Introduction to Business Law.</p></article>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="list">
+    <article><h3>Research intern at a medical center</h3>
+      <p class="when">Summer 2024</p>
+      <p>Learned basic biostatistics and ran a meta-analysis on how auditory stimulation affects sleep quality.</p></article>
+    <article><h3>Front desk at a climbing gym</h3>
+      <p class="when">2022 to present</p>
+      <p>Check in members, answer phones, and give tours and orientations to new climbers.</p></article>
+    <article><h3>Volunteering</h3>
+      <p>Organized material deliveries and helped teach children on a trip to Guatemala.</p></article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="list">
+    <article><h3>Directing AI coding agents</h3><p>Writing project briefs, setting safety rules and automated checks, and testing the results. I build with AI rather than writing the code by hand.</p></article>
+    <article><h3>Research and writing</h3><p>Source-based papers, essays and legal case briefs.</p></article>
+    <article><h3>Talking with people</h3><p>Four years at a front desk.</p></article>
+  </div>
+</section>
+</main>
+
+<footer>Built with Claude Code. The <a href="https://github.com/seanryanhoffman/seanryanhoffman.github.io">code for this page</a> is public.</footer>
+</div>
+
+<script>
+{
+  const D = ["no", "pa", "re", "ci", "vo", "mu", "xa", "ze", "bi", "so"];
+  const slider = document.getElementById("db"), num = document.getElementById("num"), mean = document.getElementById("mean");
+  const round = x => x >= 10 ? Math.round(x) : Math.round(x * 10) / 10;
+  const show = () => {
+    const n = +slider.value, odds = 10 ** (Math.abs(n) / 10), p = 100 / (1 + 10 ** (-n / 10));
+    num.textContent = (n < 0 ? "ni’u " : "") + [...String(Math.abs(n))].map(d => D[d]).join("") + " la’a’o";
+    mean.textContent = n === 0 ? "I’d call rain a coin flip. That’s 50%."
+      : `I’d give ${round(odds)} to 1 that it ${n > 0 ? "will" : "won’t"} rain. That’s about ${Math.round(p)}%${n < 0 ? " for rain" : ""}.`;
+    slider.setAttribute("aria-valuetext", mean.textContent);
+  };
+  slider.addEventListener("input", show); show();
+}
+</script>
+</body>
+</html>
